@@ -7,9 +7,9 @@
     "node": ">=20.9.0"
   },
   "scripts": {
-    "start": "node ./build/index.js",
-    "build": "rimraf ./build && tsc",
-    "dev": "nodemon",
+    "start": "node init && node ./build/index.js",
+    "build": "node init && rimraf ./build && tsc",
+    "dev": "node init && nodemon",
     "lint": "eslint ./src/",
     "lint-fix": "eslint ./src/ --fix"
   },
